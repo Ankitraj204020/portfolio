@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ankit | Portfolio</title>
+    <meta name="description" content="Ankit's portfolio showcasing projects, experience, and links.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <h1 class="name">Portfolio</h1>
+                <p class="tagline">Software Engineer </p>
+            </div>
+            <nav class="actions" aria-label="Primary">
+                <a class="btn" href="https://github.com/Ankitraj204020" target="_blank" rel="noreferrer noopener" aria-label="GitHub">
+                    <span class="btn-icon" aria-hidden="true">🐙</span>
+                    <span class="btn-text">GitHub</span>
+                </a>
+                <a class="btn" href="https://www.linkedin.com/in/ankit-raj-6b528a236" target="_blank" rel="noreferrer noopener" aria-label="LinkedIn">
+                    <span class="btn-icon" aria-hidden="true">🔗</span>
+                    <span class="btn-text">LinkedIn</span>
+                </a>
+                <a class="btn btn-primary" href="https://drive.google.com/file/d/1T9mm8AXm7eHTP8ulpJLlieZlar8T8yZ_/view" target="_blank" rel="noreferrer noopener" aria-label="Resume">
+                    <span class="btn-icon" aria-hidden="true">📄</span>
+                    <span class="btn-text">Resume</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="container hero">
+            <div class="hero-inner">
+                <div class="hero-content">
+                    <h1 class="hero-title">Ankit Raj</h1>
+                    <p class="hero-desc">I’m a Python Developer and Generative AI enthusiast passionate about building intelligent, scalable, and data-driven solutions. My interests lie in developing automation tools, AI-powered applications, and exploring the intersection of machine learning and modern web technologies.</p>
+                </div>
+                <div class="hero-media">
+                    <div class="avatar-frame">
+                        <img class="avatar" src="profile.jpg" alt="Portrait of Ankit Raj" loading="eager" decoding="async" width="512" height="512" onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=Ankit+Raj&background=1c2b4b&color=fff&size=512';">
+                    </div>
+                </div>
+            </div>
+            <div class="marquee relative mt-6 overflow-hidden border border-[color:var(--border)] bg-[color:var(--panel)]">
+                <div class="marquee-track flex items-center whitespace-nowrap py-2 text-sm sm:text-base text-[color:var(--muted)]">
+                    <span class="mx-6 font-semibold tracking-wide">Python Developer — Generative AI</span>
+                    <span class="mx-6 font-semibold tracking-wide">Python Developer — Generative AI</span>
+                    <span class="mx-6 font-semibold tracking-wide">Python Developer — Generative AI</span>
+                    <span class="mx-6 font-semibold tracking-wide">Python Developer — Generative AI</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="container intro" id="about">
+            <div class="about-inner">
+                <h2>About</h2>
+                <p>
+                    I’m a passionate Software Engineer specializing in Python development and Generative AI, with a strong foundation in cybersecurity principles. I love building intelligent, efficient, and secure applications that solve real-world problems through innovation and automation.
+
+                    My expertise lies in developing scalable back-end systems, integrating AI models into practical solutions, and exploring how artificial intelligence can transform everyday technology. I also maintain a keen interest in cybersecurity — ensuring that the solutions I create are not only smart but also safe and reliable.
+                    
+                    I’m continuously learning, experimenting, and contributing to the AI-driven future — one project at a time.
+                </p>
+            </div>
+        </section>
+
+        <section class="container projects" id="projects" aria-labelledby="projects-title">
+            <div class="section-head">
+                <h2 id="projects-title">Projects</h2>
+                <div class="section-sub">Touch and feel of my work experience </div>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-media">
+                        <img class="project-img" src="smart-home-hub.jpg" alt="Smart Home Automation dashboard on tablet" loading="lazy">
+                    </div>
+                    <div class="project-card-body">
+                        <h3 class="project-title">Smart Home Automation</h3>
+                        <p class="project-desc">Control your home devices with your voice using AI. Like : Ac , Fan , Light , etc.</p>
+                    </div>
+                    <div class="project-card-actions">
+                        <a class="link" href="#" target="_blank" rel="noreferrer noopener">Live</a>
+                        <a class="link" href="#" target="_blank" rel="noreferrer noopener">Code</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-media">
+                        <img class="project-img" src="assets/projects/project2.jpg" alt="Project Two screenshot" loading="lazy">
+                    </div>
+                    <div class="project-card-body">
+                        <h3 class="project-title">Project Two</h3>
+                        <p class="project-desc">API-driven backend with caching and monitoring.</p>
+                    </div>
+                    <div class="project-card-actions">
+                        <a class="link" href="#" target="_blank" rel="noreferrer noopener">Live</a>
+                        <a class="link" href="#" target="_blank" rel="noreferrer noopener">Code</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-media">
+                        <img class="project-img" src="assets/projects/project3.jpg" alt="Project Three screenshot" loading="lazy">
+                    </div>
+                    <div class="project-card-body">
+                        <h3 class="project-title">Project Three</h3>
+                        <p class="project-desc">Design system with accessible components.</p>
+                    </div>
+                    <div class="project-card-actions">
+                        <a class="link" href="#" target="_blank" rel="noreferrer noopener">Live</a>
+                        <a class="link" href="#" target="_blank" rel="noreferrer noopener">Code</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <section class="container contact" id="contact">
+        <div class="contact-inner">
+            <h2>Contact</h2>
+            <p class="contact-sub">Feel free to reach out for collaboration or opportunities.</p>
+            <div class="contact-items">
+                <a class="contact-link" href="mailto:youremail@example.com">youremail@example.com</a>
+                <a class="contact-link" href="tel:+911234567890">+91 12345 67890</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="mt-10 border-t border-[color:var(--border)] bg-transparent">
+        <div class="container">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-3 py-6 text-[color:var(--muted)] text-sm">
+                <div class="flex items-center gap-2">
+                    <span>© <span id="year"></span> Ankit Raj </span>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a class="text-[color:var(--primary)] hover:underline" href="#projects">Projects</a>
+                    <a class="text-[color:var(--primary)] hover:underline" href="https://github.com/Ankitraj204020" target="_blank" rel="noreferrer noopener">GitHub</a>
+                    <a class="text-[color:var(--primary)] hover:underline" href="https://www.linkedin.com/in/ankit-raj-6b528a236" target="_blank" rel="noreferrer noopener">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
+
+
